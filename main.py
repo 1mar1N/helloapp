@@ -1,3 +1,7 @@
+def greet_black():
+    print("hello black")
+
+
 def main():
     print("hello")
 
